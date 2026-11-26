@@ -40,11 +40,11 @@
                 android:textColor="#FFFFFFFF"
                 android:textSize="26sp" />
 
-            <!-- The date line, with the ADB keep-on pill on its right: On, the launcher restores the
+            <!-- The date line, with the ADB keep-on pill at its far right: On, the launcher restores the
                  developer-options switch on every start; Off leaves it to the TV. The pill is the header
                  pills' shape (pill_bg / pill_text), so focus reads the same as the rest of Home. -->
             <LinearLayout
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
                 android:focusable="false"
@@ -59,25 +59,29 @@
                     android:textColor="#B3FFFFFF"
                     android:textSize="12sp" />
 
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
                 <LinearLayout
                     android:id="@+id/panelAdb"
                     android:layout_width="wrap_content"
-                    android:layout_height="26dp"
-                    android:layout_marginStart="12dp"
+                    android:layout_height="32dp"
                     android:background="@drawable/pill_bg"
                     android:clickable="true"
                     android:focusable="true"
                     android:focusableInTouchMode="true"
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
-                    android:paddingStart="10dp"
-                    android:paddingEnd="10dp">
+                    android:paddingStart="15dp"
+                    android:paddingEnd="15dp">
 
                     <View
                         android:id="@+id/panelAdbDot"
-                        android:layout_width="6dp"
-                        android:layout_height="6dp"
-                        android:layout_marginEnd="6dp"
+                        android:layout_width="7dp"
+                        android:layout_height="7dp"
+                        android:layout_marginEnd="7dp"
                         android:background="@drawable/status_dot" />
 
                     <TextView
@@ -88,7 +92,7 @@
                         android:fontFamily="@string/font_medium"
                         android:singleLine="true"
                         android:textColor="@drawable/pill_text"
-                        android:textSize="11sp" />
+                        android:textSize="12sp" />
                 </LinearLayout>
             </LinearLayout>
         </LinearLayout>
